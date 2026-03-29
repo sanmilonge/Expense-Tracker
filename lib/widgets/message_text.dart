@@ -1,0 +1,10 @@
+import 'package:flutter/material.dart';
+
+class MessageText extends StatelessWidget {
+  const MessageText(this.text, {super.key});
+  final String text;
+  @override
+  Widget build(BuildContext context) {
+    return Text(text, style: TextTheme.of(context).displayMedium);
+  }
+}
